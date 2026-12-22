@@ -18,7 +18,7 @@ Thank you for your interest in contributing! This document provides guidelines f
 ```bash
 # Fork on GitHub, then clone your fork
 git clone https://github.com/Anchalpatil27/database-layering
-cd database-scaling-lab
+cd database-layering
 ```
 
 ### 2. Set Up Development Environment
