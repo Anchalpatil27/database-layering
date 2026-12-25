@@ -1,5 +1,9 @@
 # Database Architecture Layers
 
+**[Open the LayerLab playground](https://anchalpatil27.github.io/database-layering/)** · [Backend benchmarks](https://anchalpatil27.github.io/database-layering/#benchmarks)
+
+Run the default query twice to see a cache miss turn into a hit. The interactive demo uses in-browser SQLite and models the backend services. L3–L10 are simulations. The separate benchmark charts use recorded FastAPI responses from Docker.
+
 Maintained by [Anchal Patil](https://github.com/Anchalpatil27).
 
 Adapted from [Database Architecture Layers](https://github.com/Anchalpatil27/database-layering) under the [MIT license](LICENSE). The dates reconstruct a learning schedule and do not represent original development dates.
@@ -10,7 +14,7 @@ Adapted from [Database Architecture Layers](https://github.com/Anchalpatil27/dat
 [![Redis](https://img.shields.io/badge/Redis-7-red.svg)](https://redis.io/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-green.svg)](https://fastapi.tiangolo.com/)
 
-A comprehensive, production-ready implementation of 10 database architecture patterns, demonstrating the evolution from simple single-database setups to globally distributed enterprise systems.
+Eleven database architecture examples, from a single database to regional routing.
 
 ## 🎯 Overview
 
@@ -285,3 +289,18 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Built with ❤️ for the developer community**
 
 *Complete database architecture evolution from prototype to production*
+
+## Dashboard development
+
+Serve the static files with `python3 -m http.server 8080 --directory docs`. Visit
+`http://localhost:8080/`. There is no build step. The page self-hosts Inter, sql.js
+and blueimp-md5 under `docs/vendor` with their licenses.
+
+To run the browser smoke test, install Chrome and `playwright-core`, then run
+`node tools/check-demo.cjs http://localhost:8080/`. Omit the URL to test GitHub Pages.
+
+To reproduce the backend measurements, start fresh L0, L1 and L2 Compose
+stacks on ports 8000, 8001 and 8002. Run `python3 tools/measure.py > samples.json`.
+This replaces the key `layerlab-bench` in each local stack. Inspect the results
+before replacing `docs/measurements.json`. The browser sandbox and recorded
+measurements are independent.

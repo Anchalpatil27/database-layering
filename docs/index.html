@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>LayerLab · Database Architecture Playground</title>
+    <meta
+      name="description"
+      content="Explore 11 database architectures, trace a query and compare measured FastAPI, PostgreSQL and Redis performance. An interactive lab by Anchal Patil."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="vendor/sql-wasm.js"></script>
+    <script defer src="vendor/md5.min.js"></script>
+    <script defer src="art.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#l2"
+          ><img src="mark.svg" width="36" height="36" alt="" />LayerLab</a
+        >
+        <nav>
+          <a href="#playground" data-icon="boxes">Playground</a
+          ><a href="#benchmarks" data-icon="chart">Benchmarks</a
+          ><a href="#guide" data-icon="book">Guide</a>
+        </nav>
+        <a
+          class="github"
+          href="https://github.com/Anchalpatil27/database-layering"
+          target="_blank"
+          rel="noopener"
+          data-icon="github"
+          >GitHub <span data-icon="up"></span
+        ></a>
+      </div>
+    </header>
+    <main class="wrap" id="main"></main>
+    <footer class="wrap">
+      <span
+        >LayerLab &nbsp; / &nbsp;
+        <a href="https://github.com/Anchalpatil27">Anchal Patil</a></span
+      ><a href="#guide">How this lab works ↗</a>
+    </footer>
+    <noscript>This interactive lab requires JavaScript.</noscript>
+    <dialog id="dialog"></dialog>
+  </body>
+</html>
